@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { getContent } from "@/content";
 import { allowIndexing, getSiteUrl } from "@/lib/site";
+import { Analytics } from "@vercel/analytics/react";
 
 // Self-hosted at build time by next/font — no runtime request to Google.
 const inter = Inter({
@@ -56,7 +57,10 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang={content.locale} className={inter.variable}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

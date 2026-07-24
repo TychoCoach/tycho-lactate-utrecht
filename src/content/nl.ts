@@ -447,6 +447,13 @@ export const nl: PageContent = {
     secondaryCta: { label: "Zo werkt de test", href: "#werkwijze" },
   },
 
+  stickyBar: {
+    label: "Lactaattest — Utrecht",
+    note: "prijs volgt",
+    cta: { label: "Plan je test", href: "#aanvraag" },
+    regionLabel: "Snelle actiebalk",
+  },
+
   footer: {
     tagline:
       "Professionele wielercoaching op wetenschappelijke basis, persoonlijk afgestemd op jouw doelen.",

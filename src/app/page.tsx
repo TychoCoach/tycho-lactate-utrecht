@@ -12,6 +12,7 @@ import { RequestForm } from "@/components/RequestForm";
 import { Results } from "@/components/Results";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { StickyCta } from "@/components/StickyCta";
 import { SubNav } from "@/components/SubNav";
 import { Translate } from "@/components/Translate";
 import { Why } from "@/components/Why";
@@ -50,6 +51,7 @@ export default function Page() {
       </main>
 
       <SiteFooter content={content} />
+      <StickyCta content={content} />
     </div>
   );
 }

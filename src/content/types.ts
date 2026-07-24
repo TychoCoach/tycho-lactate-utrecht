@@ -207,6 +207,12 @@ export interface PageContent {
     primaryCta: CtaLink;
     secondaryCta: CtaLink;
   };
+  stickyBar: {
+    label: string;
+    note: string;
+    cta: CtaLink;
+    regionLabel: string;
+  };
   footer: {
     tagline: string;
     person: string;
